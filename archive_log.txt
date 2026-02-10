@@ -1,0 +1,1 @@
+[2026-02-10 10:51:22] Archive créée : logs_archive_20260210_105112.tar.gz pour le dossier /var/log
